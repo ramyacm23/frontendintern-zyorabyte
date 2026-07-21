@@ -3,119 +3,58 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Developer Launch Page</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <title>Ramya | Day 2 HTML Deep Dive</title>
   </head>
   <body>
-    <div class="page-shell">
-      <header class="hero">
-        <p class="eyebrow">Day 1 • Zyorabyte Frontend Internship</p>
-        <h1>Developer Launch Page</h1>
-        <p class="hero-copy">
-          I am starting this internship focused on building responsive interfaces,
-          writing cleaner code, and shipping small projects with real momentum.
+    <header id="top">
+      <p>Day 2 - HTML Deep Dive</p>
+      <h1>Ramya's Frontend Internship Page</h1>
+      <p>
+        This page upgrades my Day 1 launch page into a multi-section site using
+        semantic HTML before any new styling is added.
+      </p>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>
+          I am Ramya, a frontend learner who enjoys turning ideas into clear,
+          useful interfaces and growing through daily practice.
         </p>
-        <div class="hero-band">
-          <ul class="skill-tags" aria-label="Learning focus">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Git Workflow</li>
-          </ul>
-          <p class="hero-note">15 days, consistent commits, and a public trail of progress.</p>
-        </div>
-      </header>
+        <p>
+          During this internship, I am focusing on stronger HTML structure,
+          better developer habits, and more confidence with shipping my work.
+        </p>
+      </section>
 
-      <main class="content">
-        <section class="card-grid" aria-label="Introduction">
-          <article class="card">
-            <p class="card-label">Who I Am</p>
-            <h2>Frontend learner with a builder's mindset</h2>
-            <p>
-              I enjoy turning ideas into simple, usable web experiences and I
-              want to get faster with HTML, CSS, JavaScript, and developer
-              workflow basics.
-            </p>
-          </article>
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <p>This section will list the main skills I am practicing this week.</p>
+      </section>
 
-          <article class="card">
-            <p class="card-label">Why I Joined</p>
-            <h2>To practice consistency in public</h2>
-            <p>
-              I joined this internship to strengthen my fundamentals, work more
-              like a real developer, and leave with projects I can confidently
-              share.
-            </p>
-          </article>
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p>This section will show my learning journey in a table format.</p>
+      </section>
 
-          <article class="card">
-            <p class="card-label">What Success Looks Like</p>
-            <h2>Small wins shipped every single day</h2>
-            <p>
-              By the end of this internship, I want a stronger workflow, better
-              frontend instincts, and a portfolio of projects that shows steady
-              improvement instead of one last-minute push.
-            </p>
-          </article>
-        </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>This section will include a practice contact form with labels.</p>
+      </section>
+    </main>
 
-        <section class="roadmap" aria-labelledby="roadmap-title">
-          <div class="section-heading">
-            <p class="card-label">15-Day Plan</p>
-            <h2 id="roadmap-title">What I will build over the next two weeks</h2>
-          </div>
-
-          <div class="roadmap-list">
-            <article class="roadmap-item">
-              <span class="roadmap-days">Days 1-3</span>
-              <h3>Strong foundations</h3>
-              <p>Semantic HTML, polished CSS, Git basics, and a clean landing page.</p>
-            </article>
-
-            <article class="roadmap-item">
-              <span class="roadmap-days">Days 4-6</span>
-              <h3>Responsive interfaces</h3>
-              <p>Layouts that adapt well on desktop and mobile without losing clarity.</p>
-            </article>
-
-            <article class="roadmap-item">
-              <span class="roadmap-days">Days 7-9</span>
-              <h3>Interactive JavaScript</h3>
-              <p>DOM events, simple logic, validation, and more engaging user flows.</p>
-            </article>
-
-            <article class="roadmap-item">
-              <span class="roadmap-days">Days 10-12</span>
-              <h3>Data and real-world UI</h3>
-              <p>API calls, async thinking, and dynamic components that feel alive.</p>
-            </article>
-
-            <article class="roadmap-item">
-              <span class="roadmap-days">Days 13-15</span>
-              <h3>Polish and publish</h3>
-              <p>Final refinement, better documentation, and portfolio-ready project delivery.</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="promise" aria-labelledby="promise-title">
-          <div>
-            <p class="card-label">My Promise</p>
-            <h2 id="promise-title">Show up, build in public, and improve one project at a time.</h2>
-          </div>
-          <p>
-            I joined this program because I want to turn learning into visible
-            output, practice real developer habits, and finish with work that
-            proves I can start, iterate, and ship.
-          </p>
-        </section>
-      </main>
-    </div>
+    <footer>
+      <p>Built for the Zyorabyte Frontend Internship Day 2 task.</p>
+      <p><a href="#top">Back to top</a></p>
+    </footer>
   </body>
 </html>
