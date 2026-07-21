@@ -1,137 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ramya | Day 2 HTML Deep Dive</title>
+    <title>Ramya | Day 3 CSS and Flexbox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header id="top">
-      <p>Day 2 - HTML Deep Dive</p>
-      <h1>Ramya's Frontend Internship Page</h1>
-      <p>
-        This page upgrades my Day 1 launch page into a multi-section site using
-        semantic HTML before any new styling is added.
-      </p>
-      <nav aria-label="Primary navigation">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+    <header class="site-header" id="top">
+      <div class="top-bar">
+        <a class="brand" href="#top">
+          <span class="brand-mark">R</span>
+          <span class="brand-copy">
+            <span class="brand-kicker">Day 3 - CSS I</span>
+            <span class="brand-name">Ramya</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <section class="hero" aria-labelledby="page-title">
+        <p class="hero-tag">Week 1 Foundations</p>
+        <h1 id="page-title">
+          Box model, flexbox, and a more polished personal page
+        </h1>
+        <p class="hero-copy">
+          Day 3 is where yesterday&apos;s semantic structure starts to feel like
+          a real site. I am pairing clean HTML with intentional spacing,
+          typography, and layout decisions.
+        </p>
+      </section>
     </header>
 
-    <main>
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About Me</h2>
-        <p>
-          I am Ramya, a frontend learner who enjoys turning ideas into clear,
-          useful interfaces and growing through daily practice.
-        </p>
-        <p>
-          During this internship, I am focusing on stronger HTML structure,
-          better developer habits, and more confidence with shipping my work.
-        </p>
-        <figure>
-          <img
-            src="learning-journey.svg"
-            alt="Illustration of a laptop with code beside a checklist for HTML, accessibility, and Git practice"
-            width="360"
-            height="220"
-          />
-          <figcaption>
-            I am building structure first so later CSS and JavaScript have a
-            cleaner foundation.
-          </figcaption>
-        </figure>
+    <main class="page-shell">
+      <section class="panel" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am Ramya, a frontend learner who enjoys turning ideas into
+              interfaces that feel clear, useful, and thoughtfully built.
+            </p>
+            <p>
+              This internship is helping me sharpen my HTML, practice stronger
+              layout thinking, and build the habit of shipping steady progress
+              instead of waiting for perfect timing.
+            </p>
+          </div>
+
+          <figure class="about-figure">
+            <img
+              src="learning-journey.svg"
+              alt="Illustration of a laptop with code beside a checklist for HTML, accessibility, and Git practice"
+              width="360"
+              height="220"
+            />
+            <figcaption>
+              Structure first, then polish, then interaction.
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
-      <section id="skills" aria-labelledby="skills-title">
-        <h2 id="skills-title">Skills</h2>
-        <p>
-          This week, I am practicing the HTML fundamentals that make websites
-          easier to read, maintain, and improve.
+      <section class="panel" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="section-kicker">Skills</p>
+          <h2 id="skills-title">What I Am Practicing</h2>
+        </div>
+
+        <p class="section-copy">
+          These are the core skills I am focusing on this week as I strengthen
+          my frontend foundation.
         </p>
-        <ul>
-          <li>Using semantic tags for clear page structure</li>
-          <li>Writing a logical heading hierarchy for each section</li>
-          <li>Organizing information with lists, tables, and anchor links</li>
-          <li>Committing my work in smaller, meaningful Git updates</li>
+
+        <ul class="skill-list">
+          <li class="skill-card">
+            <h3>Semantic Layouts</h3>
+            <p>
+              Using meaningful page structure so every section is easier to read
+              and maintain.
+            </p>
+          </li>
+          <li class="skill-card">
+            <h3>Box Model Control</h3>
+            <p>
+              Practicing margin, padding, borders, and spacing with more
+              intention across the page.
+            </p>
+          </li>
+          <li class="skill-card">
+            <h3>Flexbox Patterns</h3>
+            <p>
+              Building horizontal and responsive layouts that stay clean on
+              smaller screens.
+            </p>
+          </li>
+          <li class="skill-card">
+            <h3>Accessible Forms</h3>
+            <p>
+              Keeping labels, readable inputs, and sensible structure in place
+              while styling the form.
+            </p>
+          </li>
         </ul>
       </section>
 
-      <section id="education" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <p>
-          My current learning journey combines internship tasks with consistent
-          self-practice outside the daily assignments.
+      <section class="panel" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="section-kicker">Education</p>
+          <h2 id="education-title">Current Learning Path</h2>
+        </div>
+
+        <p class="section-copy">
+          My learning rhythm combines daily internship tasks with personal
+          practice so each concept is used more than once.
         </p>
-        <table>
-          <caption>Current learning path and recent practice areas</caption>
-          <thead>
-            <tr>
-              <th scope="col">Program</th>
-              <th scope="col">Timeline</th>
-              <th scope="col">Format</th>
-              <th scope="col">Focus</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Zyorabyte Frontend Internship</td>
-              <td>July 2026</td>
-              <td>Daily hands-on tasks</td>
-              <td>Semantic HTML, CSS foundations, and Git workflow</td>
-            </tr>
-            <tr>
-              <td>Self-Directed Practice</td>
-              <td>Ongoing</td>
-              <td>Personal project work</td>
-              <td>Building pages and improving structure by shipping often</td>
-            </tr>
-            <tr>
-              <td>Web Fundamentals Review</td>
-              <td>Week 1</td>
-              <td>Focused revision</td>
-              <td>Headings, links, tables, forms, and accessibility basics</td>
-            </tr>
-          </tbody>
-        </table>
+
+        <div class="table-wrap">
+          <table class="education-table">
+            <caption>
+              Current learning path and recent practice areas
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Program</th>
+                <th scope="col">Timeline</th>
+                <th scope="col">Format</th>
+                <th scope="col">Focus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Zyorabyte Frontend Internship</td>
+                <td>July 2026</td>
+                <td>Daily hands-on tasks</td>
+                <td>Semantic HTML, CSS foundations, and Git workflow</td>
+              </tr>
+              <tr>
+                <td>Self-Directed Practice</td>
+                <td>Ongoing</td>
+                <td>Personal project work</td>
+                <td>
+                  Building pages and improving structure by shipping often
+                </td>
+              </tr>
+              <tr>
+                <td>Web Fundamentals Review</td>
+                <td>Week 1</td>
+                <td>Focused revision</td>
+                <td>
+                  Headings, links, tables, forms, and accessibility basics
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
-      <section id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p>
-          This contact form is included to practice accessible HTML. It is not
+      <section class="panel" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Practice Contact Form</h2>
+        </div>
+
+        <p class="section-copy">
+          This form is styled for readability and spacing practice. It is not
           connected to a backend yet, so it will not send data anywhere.
         </p>
-        <form action="#" method="post">
+
+        <form class="contact-form" action="#" method="post">
           <fieldset>
             <legend>Send a message</legend>
-            <p>
-              <label for="name">Name</label><br />
-              <input type="text" id="name" name="name" required />
-            </p>
-            <p>
-              <label for="email">Email</label><br />
-              <input type="email" id="email" name="email" required />
-            </p>
-            <p>
-              <label for="message">Message</label><br />
-              <textarea id="message" name="message" rows="6" cols="30" required></textarea>
-            </p>
-            <p>
-              <button type="submit">Send Message</button>
-            </p>
+            <div class="form-grid">
+              <p class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+              </p>
+              <p class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+              </p>
+              <p class="field field-wide">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  required
+                ></textarea>
+              </p>
+            </div>
+            <button type="submit">Send Message</button>
           </fieldset>
         </form>
       </section>
     </main>
 
-    <footer>
-      <p>Built for the Zyorabyte Frontend Internship Day 2 task.</p>
+    <footer class="site-footer">
+      <p>Built for the Zyorabyte Frontend Internship Day 3 task.</p>
       <p><a href="#top">Back to top</a></p>
     </footer>
   </body>
