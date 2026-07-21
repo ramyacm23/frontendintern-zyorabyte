@@ -1,0 +1,42 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="360"
+  height="220"
+  viewBox="0 0 360 220"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Frontend learning journey illustration</title>
+  <desc id="desc">
+    A laptop with code on the screen beside a checklist for HTML,
+    accessibility, and Git practice.
+  </desc>
+  <rect width="360" height="220" rx="18" fill="#f3f4f6" />
+  <rect x="26" y="32" width="198" height="126" rx="10" fill="#1f2937" />
+  <rect x="36" y="42" width="178" height="94" rx="6" fill="#111827" />
+  <rect x="94" y="158" width="62" height="12" rx="6" fill="#9ca3af" />
+  <rect x="74" y="170" width="102" height="10" rx="5" fill="#d1d5db" />
+  <rect x="49" y="56" width="70" height="10" rx="5" fill="#60a5fa" />
+  <rect x="49" y="74" width="122" height="8" rx="4" fill="#34d399" />
+  <rect x="49" y="90" width="104" height="8" rx="4" fill="#fbbf24" />
+  <rect x="49" y="106" width="138" height="8" rx="4" fill="#f87171" />
+  <rect x="246" y="42" width="88" height="132" rx="12" fill="#ffffff" />
+  <text x="261" y="68" font-family="Arial, sans-serif" font-size="14" fill="#111827">
+    Checklist
+  </text>
+  <rect x="262" y="82" width="14" height="14" rx="3" fill="#d1fae5" stroke="#10b981" />
+  <path d="M266 89l4 4 8-9" fill="none" stroke="#059669" stroke-width="2" />
+  <text x="284" y="94" font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    HTML
+  </text>
+  <rect x="262" y="108" width="14" height="14" rx="3" fill="#dbeafe" stroke="#3b82f6" />
+  <path d="M266 115l4 4 8-9" fill="none" stroke="#2563eb" stroke-width="2" />
+  <text x="284" y="120" font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    A11y
+  </text>
+  <rect x="262" y="134" width="14" height="14" rx="3" fill="#ede9fe" stroke="#8b5cf6" />
+  <path d="M266 141l4 4 8-9" fill="none" stroke="#7c3aed" stroke-width="2" />
+  <text x="284" y="146" font-family="Arial, sans-serif" font-size="12" fill="#374151">
+    Git
+  </text>
+</svg>
