@@ -103,7 +103,30 @@
 
       <section id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
-        <p>This section will include a practice contact form with labels.</p>
+        <p>
+          This contact form is included to practice accessible HTML. It is not
+          connected to a backend yet, so it will not send data anywhere.
+        </p>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Send a message</legend>
+            <p>
+              <label for="name">Name</label><br />
+              <input type="text" id="name" name="name" required />
+            </p>
+            <p>
+              <label for="email">Email</label><br />
+              <input type="email" id="email" name="email" required />
+            </p>
+            <p>
+              <label for="message">Message</label><br />
+              <textarea id="message" name="message" rows="6" cols="30" required></textarea>
+            </p>
+            <p>
+              <button type="submit">Send Message</button>
+            </p>
+          </fieldset>
+        </form>
       </section>
     </main>
 

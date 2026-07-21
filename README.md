@@ -1,31 +1,24 @@
-# Developer Launch Page
+# Day 2 Semantic HTML Page
 
-This repository contains my Day 1 submission for the Zyorabyte Frontend Internship.  
-The goal of this task is to practice a real developer workflow while building a simple
-personal launch page with meaningful commits.
+This repository contains my Day 2 submission for the Zyorabyte Frontend
+Internship.
 
-## Project Overview
+The Day 1 launch page has been upgraded into a multi-section website using
+plain HTML only, with a stronger focus on semantic structure and accessibility.
 
-The launch page introduces:
+## What The Page Includes
 
-- who I am as a frontend learner
-- what I plan to build over the 15-day internship
-- why I joined the program
-
-The page is built with plain HTML and CSS so the focus stays on structure, layout,
-styling fundamentals, and clean project organization.
+- a semantic `<header>`, `<nav>`, `<main>`, and `<footer>`
+- internal navigation links that jump to each section
+- an About section with an image that includes alt text
+- a Skills section built with a proper unordered list
+- an Education section presented in a table
+- a Contact section with a labeled form for name, email, and message
 
 ## Files
 
-- `index.html` - the main launch page
-- `styles.css` - layout, color, typography, animation, and responsive styling
-
-## What This Repo Demonstrates
-
-- semantic HTML structure
-- custom CSS styling and responsive design
-- a simple but intentional visual direction
-- a clean git history with separate commits for separate tasks
+- `index.html` - the Day 2 multi-section HTML page
+- `learning-journey.svg` - illustration used in the About section
 
 ## Run Locally
 
@@ -33,7 +26,7 @@ styling fundamentals, and clean project organization.
 2. Open the project folder.
 3. Launch `index.html` in any browser.
 
-## Internship Goal
+## Current Focus
 
-Over the next 15 days, I want to improve my frontend fundamentals, practice developer
-workflow consistently, and build projects that are polished enough to share publicly.
+This task is part of my effort to improve semantic HTML, accessibility basics,
+and clean Git habits through small daily projects.
