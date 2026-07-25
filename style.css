@@ -465,8 +465,16 @@ p {
     width: 100%;
   }
 
+  .skill-list {
+    flex-direction: column;
+  }
+
+  .skill-card {
+    flex: 1 1 100%;
+  }
+
   .education-table {
-    min-width: 560px;
+    min-width: 35rem;
   }
 
   .site-footer {
