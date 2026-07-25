@@ -482,3 +482,13 @@ p {
     align-items: flex-start;
   }
 }
+
+@media (max-width: 400px) {
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .nav-links li {
+    flex: 1 1 100%;
+  }
+}
